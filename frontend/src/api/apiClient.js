@@ -1,7 +1,7 @@
 import axios from 'axios';
 
 // The base URL for our backend API
-const API_URL = 'http://localhost:8000/api';
+const API_URL = 'https://upsell-backend-2nh7.onrender.com';
 
 // Export the configured client so other parts of the app can use it
 export const apiClient = axios.create({
@@ -22,4 +22,5 @@ export const uploadAndProcessFile = (file) => {
       'Content-Type': 'multipart/form-data',
     },
   });
+
 };
